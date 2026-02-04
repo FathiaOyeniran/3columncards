@@ -1,0 +1,96 @@
+.div1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+.div2{
+    background-color: hsl(31, 77%, 52%);
+    width: 250px;
+    height: 400px;
+    
+
+}
+.div3{
+    margin-top: 30px;
+    margin-left: 30px;
+}
+.div4{
+    background-color: hsl(184, 100%, 22%);
+    width: 250px;
+    height: 400px;
+}
+.div6{
+    background-color: hsl(179, 100%, 13%);
+    width: 250px;
+    height: 400px;
+}
+.h1{
+    font-weight: 700;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+}
+.p1{
+    color: white;
+    font-weight: 400;
+    font-size: smaller;
+}
+.button1{
+    border-radius: 20px;
+    margin-top: 30px;
+    padding: 10px 30px;
+    color: hsl(31, 77%, 52%);
+    box-shadow: none;
+    outline: none;
+    border: none;
+}
+.button2{
+    border-radius: 20px;
+    margin-top: 30px;
+    padding: 10px 30px;
+    color: hsl(184, 100%, 22%);
+    box-shadow: none;
+    outline: none;
+    border: none;
+}
+.button3{
+    border-radius: 20px;
+    margin-top: 30px;
+    padding: 10px 30px;
+    color: hsl(179, 100%, 13%);
+    box-shadow: none;
+    outline: none;
+    border: none;
+}
+.button1:hover{
+    background-color:hsl(31, 77%, 52%); 
+    outline: oldlace;
+    color: white;
+    border: 2px solid white;
+    cursor: pointer;
+}
+.button2:hover
+{
+    background-color:hsl(184, 100%, 22%); 
+    outline: oldlace;
+    color: white;
+    border: 2px solid white;
+    cursor: pointer;
+}
+.button3:hover{
+    background-color:hsl(179, 100%, 13%); 
+    outline: oldlace;
+    color: white;
+    border: 2px solid white;
+    cursor: pointer;
+}
+@media (max-width: 768px){
+    .div1{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: auto;        /* VERY IMPORTANT */
+        padding: 20px 0;
+    }
+}
